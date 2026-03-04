@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/styles/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>SurfThai</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-water" id="nav_logo">SurfThai</i>
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Sobre Nós</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+               <a href="carrinho.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            </button>
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Sobre Nós</a>
+                </li>
+            </ul>
+
+             <a href="carrinho.html"><button class="btn-default">
+               Peça aqui 
+        </button></a>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    Equipamentos de 
+                    <span>Artes Marciais</span>
+                </h1>
+
+                <p class="description">
+                    • Muay Thai • MMA • Boxe • Jiu-Jitsu <br>
+                    • Qualidade para atletas e iniciantes <br>
+                    • Enviamos para todo o Br
+                </p>
+
+                <div id="cta_buttons">
+                    <a href="#menu" class="btn-default">
+                        Ver Produtos
+                    </a>
+
+                    <a href="tel:+5555555555555" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+                        </button>
+                         11 96980-5487
+                    </a>
+                </div>
+
+                <div class="social-media-buttons">
+                    <a href="https://wa.me/11969805487?">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/equipamentossurf_thai/">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@academiauniaokbj">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="src/img/Prancha.png" alt="">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Produtos</h2>
+            <h3 class="section-subtitle">Aqui estão os nossos Produtos</h3>
+
+
+            <div id="projects">
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <!-- MINI CAROUSEL -->
+                    <div class="mini-carousel">
+                        <button class="mini-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        
+                        <div class="mini-track">
+                        <img src="src/img/luvavermelha.jpg" class="project-image">
+                        <img src="src/img/luvabrancaP.jpg" class="project-image">
+                        <img src="src/img/luvabranca.jpg" class="project-image">
+                        <img src="src/img/luvaazul.jpg" class="project-image">
+                        <img src="src/img/luvarosa.jpg" class="project-image">
+                        </div>
+                        
+                        <button class="mini-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    
+
+                    <h3 class="project-title">
+                        Luva de Boxe e Muay Thai MAXIMUM | 10-16oz
+                    </h3>
+
+                    <span class="project-description">
+                         Escolha o melhor modelo e qualidade para seus treinos!
+                    </span>
+
+                    <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(100+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$280,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <!-- MINI CAROUSEL -->
+                    <div class="mini-carousel">
+                        <button class="mini-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        
+                        <div class="mini-track">
+                        <img src="src/img/luvaAdidasP.png" class="project-image">
+                        <img src="src/img/luvaAdidasA.png" class="project-image">
+                        </div>
+                        
+                        <button class="mini-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <h3 class="project-title">Luva de Boxe e Muay Thai Adidas Hybrid 80 | 10-16oz </h3>
+                    <span class="project-description">Escolha o melhor modelo e qualidade para seus treinos!</span>
+
+                    <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(90+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$280,00</h4>
+                        <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/luvasMKSC.png" class="project-image">
+
+                    <h3 class="project-title">
+                        Luva de Boxe MKS CHAMPIONS III | 10-16oz
+                    </h3>
+
+                    <span class="project-description">
+                        Escolha o melhor modelo e qualidade para seus treinos!
+                    </span>
+                    
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(50+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$320,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/luvasEnergy.png" class="project-image">
+
+                    <h3 class="project-title">
+                       Luva de boxe série MKS ENERGY | 10-16oz
+                    </h3>
+
+                    <span class="project-description">
+                       Escolha o melhor modelo e qualidade para seus treinos! 
+                    </span>
+
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(100+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$230,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/luvasProspect.png" class="project-image">
+
+                    <h3 class="project-title">
+                       Luva de Boxe MKS PROSPECT | 10-16oz
+                    </h3>
+
+                    <span class="project-description">
+                      Escolha o melhor modelo e qualidade para seus treinos!
+                    </span>
+
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(150+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$200,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+         </div>
+
+
+         <div id="projects">
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/bandagem5.png" class="project-image">
+
+                    <h3 class="project-title">
+                       Bandagens elásticas 3 ou 5 metros
+                    </h3>
+
+                    <span class="project-description">
+                        Bandagem elástica para treino (Escolha a cor que mais combine com você!)
+                    </span>
+
+                    <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(150+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$60,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/bandagem.png" class="project-image">
+
+                    <h3 class="project-title">
+                        Bandagem Rápida MKS
+                    </h3>
+
+                    <span class="project-description">
+                        Bandagem rápida e prática para usar nos treinos (Gel Fast Bandage)
+                    </span>
+                    
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(60+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$120,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/bucais.png" class="project-image">
+
+                    <h3 class="project-title">
+                       Protetor Bucal Moldável
+                    </h3>
+
+                    <span class="project-description">
+                       Protetores de diversas cores para treinos de escola de combate e sparring
+                    </span>
+
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(190+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$30,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+                
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="src/img/caneleira.png" class="project-image">
+
+                    <h3 class="project-title">
+                       Caneleira Muay Thai/ KickBoxing
+                    </h3>
+
+                    <span class="project-description">
+                      Caneleira Personalizada KBJ para muay thai e kickboxing
+                    </span>
+
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(100+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$220,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="project">
+                    <div class="project-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <!-- MINI CAROUSEL -->
+                    <div class="mini-carousel">
+                        <button class="mini-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        
+                        <div class="mini-track">
+                        <img src="src/img/shortsKBJ.png" class="project-image">
+                        <img src="src/img/camisaKBJ.png" class="project-image">
+                        </div>
+                        
+                        <button class="mini-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+
+                    <h3 class="project-title">
+                        Vestuário KBJ
+                    </h3>
+
+                    <span class="project-description">
+                        Modelos Únicos e Confortáveis que te fazem ser um Tigre ainda mais poderoso!
+                    </span>
+
+                     <div class="project-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(185+)</span>
+                    </div>
+
+                    <div class="project-price">
+                        <h4>R$60,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+         </div>
+        </section>
+
+
+        <section id="testimonials">
+            <img src="src/images/zprodblack.png" id="testimonial_chef" alt="">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                    Depoimentos
+                </h2>
+                <h3 class="section-subtitle">
+                    O que os clientes falam de nós 
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="src/img/avatar.png" class="feedback-avatar">
+
+                        <div class="feedback-content">
+                            <p>
+                                Nelson 
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis voluptas suscipit ut"
+                            </p>
+                        </div>
+                    </div>
+                    <div class="feedback">
+                        <img src="src/img/avatar.png" class="feedback-avatar">
+
+                        <div class="feedback-content">
+                            <p>
+                                Isabela 
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis voluptas suscipit ut"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-default">
+                    Ver mais avaliações
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2026
+            </span>
+
+            <div class="social-media-buttons">
+                    <a href="https://wa.me/11969805487?">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/equipamentossurf_thai/">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@academiauniaokbj">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="src/js/script.js"></script>
+    <script src="src/js/carrinho.js"></script>
+</body>
+</html>

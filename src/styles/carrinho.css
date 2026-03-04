@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  padding: 40px 16px;
+}
+
+#cart-section {
+  background: rgba(212, 6, 6, 0.15);
+  border-radius: 16px;
+  padding: 28px;
+  color: #fff;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+  margin: auto;
+  max-width: 800px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+#cart-container {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+.cart-item span {
+  font-weight: 600;
+}
+
+.cart-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.cart-actions button {
+  background: #ffcb45;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart-actions button:hover {
+  background: #f8d477;
+}
+
+#cart-summary {
+  margin-top: 24px;
+  text-align: right;
+}
+
+#cart-summary h4 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: #ffcb45;
+}
+
+.btn-default {
+  background: #ffcb45;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-default:hover {
+  background: #f8d477;
+}
+
+#empty-cart {
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0.7;
+}
